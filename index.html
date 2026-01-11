@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8"/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+		<title>Поиск фильмов</title>
+		<link rel="stylesheet" href="style.css"/>
+	</head>
+	<body>
+		<div class="container">
+			<h1>🎬 Найди свой фильм</h1>
+			
+			<input
+				type = "text"
+				id = "search-input"
+				placeholder = "Введите название фильма..."
+				autofocus
+			/>
+			
+			<div id="loading" class="hidden">Поиск...</div>
+			
+			<div id="error-message" class="error hidden"></div>
+			
+			<div id="movies-list" class="movie-grid hidden"></div>
+			
+			<div id="movie-detail" class="movie-detail hidden">
+				<button id="back-btn">&larr; Назад</button>
+				<div id="detail-content"></div>
+			</div>
+		</div>
+		
+		<script src="script.js"></script>
+	</body>
+</html>
